@@ -1,7 +1,6 @@
-
 from flask import Flask, jsonify, request
-
-app = Flask(__name__)
+from flask_cors import CORS
+CORS(app)
 
 bot_status = "stopped"
 current_song = None
